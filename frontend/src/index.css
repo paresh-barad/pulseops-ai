@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-slate-800 bg-slate-900/50 p-6 shadow-lg backdrop-blur;
+  }
+
+  .btn-primary {
+    @apply rounded-lg bg-pulse-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-pulse-500;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+}
